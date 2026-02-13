@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Answer5</title>
+
+    <style>
+        h1 {
+            font-size: 70px;
+            align-items: center;
+            color: rgb(152, 60, 140);
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+            background-color: rgb(147, 82, 138);
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Increase & Decrease</h1>
+    <button onclick="increase()">Increase</button>
+    <button onclick="decrease()">Decrease</button>
+    <h2 id="num">0</h2>
+    <script>
+        var count = 0;
+        function increase() {
+            count++;
+            num.innerText = count;
+        }
+        function decrease() {
+            count--;
+            num.innerText = count;
+        }
+    </script>
+</body>
+
+</html>
